@@ -18,7 +18,7 @@ const PROJECTS = [
     stack: ["AWS Bedrock", "Node.js", "TypeScript", "React", "pgvector", "SSE"],
     mock: "rag",
     demo: "",
-    code: "",
+    code: "https://github.com/ShubhamGaur-277/docchat",
     video: "",
   },
   {
@@ -35,7 +35,7 @@ const PROJECTS = [
     stack: ["AI agents", "AWS Bedrock", "Node.js", "TypeScript", "React"],
     mock: "agent",
     demo: "",
-    code: "",
+    code: "https://github.com/ShubhamGaur-277/opspilot",
     video: "",
   },
   {
@@ -52,7 +52,7 @@ const PROJECTS = [
     stack: ["PostgreSQL", "Node.js", "React", "Stripe", "Docker", "GitHub Actions"],
     mock: "saas",
     demo: "",
-    code: "",
+    code: "https://github.com/ShubhamGaur-277/launchkit",
     video: "",
   },
 ];
